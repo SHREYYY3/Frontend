@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Inter", sans-serif;
+      }
+
+      body {
+        background: #e5e5e5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 109vh;
+        min-width: 110vw;
+      }
+
+      .container {
+        display: flex;
+        width: 100%;
+        max-width: 1500px;
+        background: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+      }
+
+      .form-section {
+        flex: 1;
+        padding: 50px;
+      }
+
+      .form-section h2 {
+        font-size: 26px;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+
+      .form-section p {
+        color: #555;
+        margin-bottom: 30px;
+      }
+
+      form input,
+      form select {
+        width: 100%;
+        padding: 12px 14px;
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        font-size: 14px;
+      }
+
+      .name-fields {
+        display: flex;
+        gap: 15px;
+      }
+
+      .phone-field {
+        display: flex;
+        gap: 10px;
+      }
+
+      .phone-field select {
+        width: 30%;
+      }
+
+      .employee-options {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 25px;
+      }
+
+      .option1 {
+        border: 3px solid #2e16e5;
+        border-radius: 8px;
+        padding: 10px;
+        display: flex;
+        align-items: left;
+        gap: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+        justify-content: left;
+      }
+      .option2 {
+        border: 1px solid #0d0c11;
+        border-radius: 8px;
+        padding: 10px;
+        display: flex;
+        align-items: left;
+        gap: 1px;
+        cursor: pointer;
+        justify-content: left;
+        transition: 0.3s;
+      }
+      .option2 p {
+        align-content: baseline;
+        justify-content: baseline;
+      }
+
+      .option input {
+        display: none;
+      }
+
+      .option-content {
+        display: flex;
+        align-items: center;
+        gap: 1px;
+        justify-content: center;
+      }
+
+      .option strong {
+        display: block;
+      }
+
+      .option p {
+        color: #666;
+        font-size: 13px;
+      }
+
+      .option:hover,
+      .option input:checked + .option-content {
+        border-color: #0052ff;
+        background: #f0f5ff;
+      }
+
+      button {
+        background: #0052ff;
+        color: white;
+        border: none;
+        padding: 14px;
+        width: 100%;
+        font-size: 16px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      button:hover {
+        background: #003bbd;
+      }
+
+      .image-section {
+        flex: 1;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .image-section img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+
+  <body>
+    <section class="container">
+      <div class="form-section">
+        <h2>Chat to our team</h2>
+        <p>
+          Need help with something? Want a demo? Get in touch with our friendly
+          team and we’ll get in touch within 2 hours.
+        </p>
+
+        <form>
+          <div class="name-fields">
+            <input type="text" placeholder="First name" required />
+            <input type="text" placeholder="Last name" required />
+          </div>
+
+          <input type="text" placeholder="Job title" required />
+          <input type="email" placeholder="Work email" required />
+
+          <div class="phone-field">
+            <select>
+              <option value="us">🇺🇸 +1</option>
+              <option value="in">🇮🇳 +91</option>
+              <option value="uk">🇬🇧 +44</option>
+            </select>
+            <input type="tel" placeholder="+1 (555) 000-0000" />
+          </div>
+          <br /><br />
+
+          <h4>Number of employees</h4>
+          <div class="employee-options">
+            <label class="option1">
+              <div class="option-content">
+                <span>👤</span>
+
+                <strong>I'm a solo creator</strong><br />
+                <p>I need to set up an account for myself.</p>
+              </div> </label
+            ><br /><br />
+
+            <label class="option2">
+              <div class="option-content">
+                <span>👥 </span>
+
+                <strong>I'm part of a team</strong><br />
+                <p>I need to set up an account for a team.</p>
+              </div>
+            </label>
+          </div>
+
+          <button type="submit">Get in touch</button>
+        </form>
+      </div>
+
+      <span class="image-section">
+        <img src="./images/ui_section.png" alt="img is here!" />
+      </span>
+    </section>
+  </body>
+</html>
